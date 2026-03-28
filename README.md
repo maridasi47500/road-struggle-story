@@ -1,3 +1,15 @@
+# Classical Pop Buddies
+
+Flask project for a story concept about three–four classical‑pop friends traveling in rough conditions, chasing a fragile dream.
+
+## Run locally
+
+```bash
+python -m venv venv
+source venv/bin/activate  # on Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+
 # road-struggle-story
 Bla-bla-bla
 🎤 Concept: “Classical Pop Buddies” — A Backstage Road‑Struggle Story
