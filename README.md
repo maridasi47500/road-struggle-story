@@ -1,6 +1,6 @@
 # Classical Pop Buddies
-
-Flask project for a story concept about three–four classical‑pop friends traveling in rough conditions, chasing a fragile dream.
+- tu fais le sport/projet/tournée musicale à plusieurs
+- Flask project for a story concept about three–four classical‑pop friends traveling in rough conditions, chasing a fragile dream.
 
 ## Run locally
 
